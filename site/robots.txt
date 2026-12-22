@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eu-compliance-woo.vercel.app/sitemap.xml

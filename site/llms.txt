@@ -1,0 +1,17 @@
+# EU Compliance for WooCommerce
+
+> Free WooCommerce plugin with EU consumer-information display tools, plus a planned Pro add-on (€59/year, waitlist open).
+
+## Free plugin
+- Withdrawal button ("Withdraw from contract here") with two-step form and immediate dated email confirmation (Directive (EU) 2023/2673 mechanics), requests stored in shop admin.
+- 2-year legal-guarantee badge on product pages.
+- Omnibus display: lowest price of the previous 30 days on sale products, from recorded price history.
+- GPSR product-safety fields (manufacturer, EU responsible person, product identifier, safety warnings) shown in a Product safety tab.
+- No external service contacted; email via the shop's own WordPress mail. Not legal advice.
+
+## Pro add-on (planned, €59/year per shop, waitlist)
+- PPWR declaration of conformity and technical dossier generator (PDF).
+- EPR report export per destination country (CSV).
+- Evidence log export (PDF).
+- Agency licence planned separately.
+- Waitlist signup by email from https://eu-compliance-woo.vercel.app/ — joining is free and non-binding; it measures demand before building.
