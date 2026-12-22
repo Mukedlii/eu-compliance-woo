@@ -1,36 +1,48 @@
-# EU Compliance for WooCommerce — validation test (2026-12-22)
+# EU Compliance for WooCommerce
 
-Research: `~/workspace/research_notes/elengedhetetlen-20261222/report.md`
+Free WordPress/WooCommerce plugin that helps EU webshops display the
+consumer information EU rules require — plus a planned Pro add-on for the
+paperwork behind it.
 
-## What this is
-A validation test, not a full launch. Free wp.org plugin (withdrawal button,
-legal-guarantee badge, Omnibus 30-day lowest price, GPSR fields) + priced
-Pro waitlist landing (€59/year: PPWR DoC/dossier generator, EPR export,
-evidence log, agency licence). Pro is built ONLY if the gate passes.
+**Website / Pro waitlist:** https://eu-compliance-woo.vercel.app/
+**Pro pre-order (€59/year, fully refundable if not delivered):**
+https://mukedliii.gumroad.com/l/qqmckg
 
-## Validation gate (from the report)
-- ≥5 payment-intent signals (waitlist signups at the shown €59/year price)
-  within 3 weeks of inbound exposure → build Pro.
-- <5 signals in 3 weeks, or <200 free installs + 0 Pro sales in 90 days → stop.
+## Free plugin (fully functional, free forever)
 
-## State 2026-12-22
-- `plugin/` free plugin v1.0.0, slug/text domain `eu-compliance-for-woocommerce`.
-  Guideline 5 clean: no locked code, no licence checks, no
-  load_plugin_textdomain; one short Pro mention + waitlist link in settings.
-- `dist/eu-compliance-for-woocommerce.zip` (15,311 bytes) built and verified
-  by unzip + grep.
-- Tests: `php tests/run-tests.php` 41/41; `php tests/audit-free-package.php` PASS.
-- `site/` landing page ready (index.html, llms.txt, robots.txt, sitemap.xml).
-  Waitlist capture = prefilled mailto to mukedlii.project@gmail.com (no free
-  form endpoint without an account; signups land in that mailbox, subject
-  "Pro waitlist — EU Compliance for WooCommerce (€59/year)").
-- NOT deployed yet: the Vercel connector here only sees the autovadasz1 team
-  (wrong account). Deploy `site/` as project `eu-compliance-woo` on the
-  personal lovi5 team via the cloud browser (mukedlii.project@gmail.com),
-  deployment protection off, then verify
-  https://eu-compliance-woo.vercel.app/ is public — the plugin's waitlist
-  link already points there, so deploy BEFORE wp.org submission (or update
-  the link in plugin/includes/class-eucw-admin.php + readme if the URL differs).
-- NOT submitted to wordpress.org (main chat + Mark). Contributors: mukedlii.
-  Screenshots/banner/icon still needed for SVN assets after approval
-  (readme lists 3 screenshots).
+- **Withdrawal button** — labelled button + form, server-side confirmation
+  step, dated confirmation email to the customer, notification to the shop,
+  stored record. A withdrawal function becomes mandatory for EU webshops on
+  **19 June 2026**, with no micro-business exemption.
+- **2-year legal-guarantee badge** on product pages (shortcode included).
+- **Omnibus lowest price** — records price history and shows the lowest
+  price in the last 30 days on sale products.
+- **GPSR product-safety fields** — manufacturer, EU responsible person,
+  product identifier and safety warnings, shown in a Product safety tab.
+
+No locked features, no licence checks, no external service calls.
+Not legal advice: the plugin helps you display required information; it does
+not guarantee legal compliance.
+
+## Planned Pro add-on (€59/year)
+
+Built only if enough shop owners pre-order; every pre-order is refunded in
+full if Pro is not built or not delivered by 31 March 2027.
+
+- **PPWR packaging dossier generator** — Declaration of Conformity and
+  technical documentation for your packaging
+- **EPR report export** — packaging quantities per country for EPR
+  declarations
+- **Evidence log** — what your shop displayed, and when
+- **Agency licence** — multiple client shops under one licence
+
+## Install
+
+Download the plugin zip from the website above (WordPress.org listing is in
+review), then in WordPress: Plugins → Add New → Upload Plugin. Requires
+WooCommerce.
+
+## Keywords
+
+woocommerce, wordpress plugin, eu compliance, withdrawal button, omnibus
+directive, gpsr, legal guarantee, ppwr, epr, webshop compliance
